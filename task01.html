@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 01 - C# 新人研修</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/line-numbers/prism-line-numbers.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', 'Noto Sans JP', sans-serif; background-color: #0f172a; color: #f8fafc; overflow-x: hidden; }
+        .glass-panel { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .nav-item { transition: all 0.3s ease; }
+        .nav-item:hover { background: rgba(56, 189, 248, 0.1); border-left: 4px solid #38bdf8; color: #38bdf8; }
+        .nav-item.active { background: rgba(56, 189, 248, 0.2); border-left: 4px solid #0284c7; color: #0284c7; font-weight: bold; }
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #475569; }
+    </style>
+</head>
+<body class="line-numbers text-slate-300 antialiased flex flex-col md:flex-row min-h-screen">
+
+    <!-- Mobile Header -->
+    <div class="md:hidden glass-panel flex justify-between items-center p-4 fixed top-0 left-0 right-0 z-50">
+        <h1 class="text-xl font-bold text-sky-400">Task 01</h1>
+        <button id="mobile-menu-btn" class="text-sky-400 focus:outline-none p-2">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Sidebar Navigation -->
+    <nav id="sidebar" class="glass-panel w-full md:w-72 flex-shrink-0 h-screen fixed md:sticky top-0 left-0 transform -translate-x-full md:translate-x-0 transition-transform duration-300 z-40 overflow-y-auto pt-16 md:pt-0">
+        <div class="p-6 hidden md:block">
+            <h1 class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-sky-400 to-blue-600">C# 新人研修</h1>
+            <p class="text-slate-400 text-sm mt-2">STEP 1 - メニュー</p>
+        </div>
+        <ul class="flex flex-col pb-20 md:pb-0 font-medium">
+            
+            <li>
+                <a href="index.html" class="nav-item flex items-center px-6 py-4 border-l-4 border-transparent text-slate-300">
+                    <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                    TOP (メニュー)
+                </a>
+            </li>
+            <li class="px-6 py-2 text-xs text-slate-500 uppercase tracking-wider mt-2">Tasks</li>
+
+            <li><a href="task01.html" class="nav-item flex items-center px-6 py-3 border-l-4 active">Task 01</a></li>
+            <li><a href="task02.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 02</a></li>
+            <li><a href="task03.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 03</a></li>
+            <li><a href="task04.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 04</a></li>
+            <li><a href="task05.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 05</a></li>
+            <li><a href="task06.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 06</a></li>
+            <li><a href="task07.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 07</a></li>
+            <li><a href="task08.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 08</a></li>
+            <li><a href="task09.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 09</a></li>
+            <li><a href="task10.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 10</a></li>
+            <li><a href="task11.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 11</a></li>
+            <li><a href="task12.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 12</a></li>
+            <li><a href="task13.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 13</a></li>
+            <li><a href="task14.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 14</a></li>
+            <li><a href="task15.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 15</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Range -->
+    <main class="flex-1 w-full max-w-full overflow-hidden pt-20 md:pt-0">
+        <div class="p-4 md:p-8 max-w-6xl mx-auto">
+            <header class="mb-6 flex flex-col md:flex-row md:justify-between md:items-end">
+                <div>
+                    <h2 class="text-3xl font-bold text-white tracking-tight">Task 01</h2>
+                    <p class="text-slate-400 mt-2">2つの数字を入力し、その合計を出力する基礎プログラムです。</p>
+                </div>
+                <!-- Back Button -->
+                <a href="index.html" class="mt-4 md:mt-0 md:flex hidden items-center px-4 py-2 border border-sky-500 text-sky-400 hover:bg-sky-500 hover:text-white rounded-lg transition-colors text-sm font-semibold">
+                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    TOPに戻る
+                </a>
+            </header>
+            
+            <div class="glass-panel rounded-xl shadow-2xl overflow-hidden relative border border-slate-700">
+                <div class="bg-slate-800/80 px-4 py-2 border-b border-slate-700/50 flex items-center">
+                    <div class="flex space-x-2 mr-4">
+                        <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                        <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                        <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                    </div>
+                    <span class="text-xs text-slate-400 font-mono">TASK_01/Task01.cs</span>
+                </div>
+                <div class="w-full overflow-x-auto">
+                    <pre class="m-0 border-0 rounded-none bg-transparent !p-4 md:!p-6 text-sm md:text-base"><code class="language-csharp">// -------------------------------------------------------------
+// 【C# プログラミングの超基礎知識】
+// 
+// ■ using System;
+// 「System（システム）」という、C#が最初から用意している
+// 便利な機能たち（画面に文字を出す機能など）を使います、という宣言です。
+// -------------------------------------------------------------
+using System;
+
+// -------------------------------------------------------------
+// ■ namespace (名前空間)
+// プログラムの「グループ名（苗字のようなもの）」です。
+// 同じ名前のクラス（設計図）があっても、namespaceが違えば
+// 別のものとして区別できるようになります。
+// -------------------------------------------------------------
+namespace TASK_01
+{
+    // -------------------------------------------------------------
+    // ■ class (クラス)
+    // プログラムの「まとまり」や「設計図」を表す基本単位です。
+    // C#のプログラムは、必ずクラスの中に書くルールになっています。
+    // ここでは「Task01」という名前のクラスを作っています。
+    // -------------------------------------------------------------
+    class Task01
+    {
+        // -------------------------------------------------------------
+        // Main (メイン) メソッド：
+        // プログラムを実行した時、一番最初に呼び出される特別な入口です。
+        //
+        // ■ static (スタティック)
+        // 「このクラス(Task01)をわざわざ実体化(コピーを作成)しなくても、
+        // 直接呼び出して使える」という意味を持つキーワードです。
+        //
+        // ■ void (ボイド)
+        // 英語で「空っぽ」という意味です。
+        // この処理（メソッド）が終わった時に、何か結果（データ）を
+        // 呼び出し元に返さない、ということを表しています。
+        // -------------------------------------------------------------
+        static void Main()
+        {
+            // -------------------------------------------------------------
+            // ■ string (ストリング) と string[] (配列)
+            // string は「文字列（文字の集まり）」を扱うための型（データの種類）です。
+            // [] が付くと「配列（はいれつ）」になり、複数のデータ（文字列）を
+            // 一直線にならべてしまえる「複数入る箱」になります。
+            // -------------------------------------------------------------
+            // ここでは入力された文字列（引数）を保存するための配列を用意します。
+            // 最初は空っぽの箱（長さ0）として準備します。
+            string[] args = new string[0];
+
+            // while (true) は「条件が永遠に真（true）である限り繰り返す」、つまり無限ループです。
+            // 中で「break（ループを抜ける）」が呼ばれるまでずっと入力を受け付けます。
+            while (true)
+            {
+                // 画面（コンソール）に「引数：」と表示します。
+                Console.Write(&quot;引数：&quot;);
+                
+                // Console.ReadLine() は、キーボードで入力した文字を受け取る命令です。
+                // 「?? &quot;&quot;」は、もし全くの空（null）だった場合に空文字（&quot;&quot;）として扱うための安全策です。
+                string age = Console.ReadLine() ?? &quot;&quot;;
+                
+                // ageが空っぽ（Enterキーだけ押された場合）のとき
+                if (age == string.Empty)
+                {
+                    // ループを終了します。
+                    break;
+                }
+
+                // --------- 配列に新しく入力されたデータを追加する処理 ---------
+                // 現在の配列の長さを調べます（最初は0、次は1...）。
+                int ix = args.Length;
+                
+                // Array.Resizeを使って、配列の長さを「今の長さ + 1」に広げます。
+                Array.Resize(ref args, ix + 1);
+                
+                // 新しく広げた一番最後の場所に、今回入力された文字を入れます。
+                args[ix] = age;
+            }
+
+            // 用意できた文字列の配列（args）を渡して、メインの課題処理を呼び出します。
+            process(args);
+        }
+
+        // -------------------------------------------------------------
+        // process メソッド：
+        // 実際の課題の処理を行う場所です。
+        // 
+        // （string[] args）の部分について：
+        // args は Arguments（アーギュメンツ：引数）の略で、
+        // 呼び出し元（Main）から渡されたデータを受け取るための変数名です。
+        // -------------------------------------------------------------
+        static void process(string[] args)
+        {
+            // 結果を保存するための変数です。最初は空の文字列にしておきます。
+            string result = &quot;&quot;;
+
+            // 課題１の処理を記述
+            // 引数で数字を2つ受け取り、その引数の合計を出力してください。
+            // 例：引数「3」と「2」が入力されたら、結果は「5」
+            
+            // argsの中には入力された文字が入っています。
+            // 長さが2以上あるか（2つの数字が入力されているか）を確認します。
+            if (args.Length &gt;= 2)
+            {
+                // int.Parse は、文字列（&quot;3&quot;など）を、計算できる
+                // 「int（イント：整数）」という型に変換する働きをします。
+                // args[0] は1つ目の入力、args[1] は2つ目の入力を指します（プログラミングは0から数えます）。
+                int num1 = int.Parse(args[0]);
+                int num2 = int.Parse(args[1]);
+                
+                // 2つの数字を足し算して、合計(sum)を出します。
+                int sum = num1 + num2;
+                
+                // sum は数字（int）なので、ToString() を使って文字（string）に変換してresultに入れます。
+                result = sum.ToString();
+            }
+            else
+            {
+                result = &quot;引数が2つ入力されていません。&quot;;
+            }
+
+            // 結果を画面に出力します。
+            Console.WriteLine(&quot;結果：&quot; + result);
+            
+            // 出力結果をすぐに見られるよう、何かキーが押されるまで画面を閉じずに待機します。
+            // （Visual Studio等で実行したとき、すぐに画面が消えるのを防ぐためです）
+            Console.ReadKey();
+        }
+    }
+}
+</code></pre>
+                </div>
+            </div>
+            
+            <!-- Mobile Back Button -->
+            <div class="mt-8 text-center md:hidden pb-10">
+                <a href="index.html" class="inline-flex items-center px-6 py-3 bg-slate-800 border border-slate-700 text-slate-300 hover:text-white rounded-xl transition-colors font-semibold">
+                    <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    TOPメニューに戻る
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Overlay for mobile menu -->
+    <div id="mobile-overlay" class="fixed inset-0 bg-black bg-opacity-50 z-30 hidden md:hidden"></div>
+
+    <script>
+        const sidebar = document.getElementById('sidebar');
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const overlay = document.getElementById('mobile-overlay');
+
+        function toggleMenu() {
+            const isClosed = sidebar.classList.contains('-translate-x-full');
+            if (isClosed) {
+                sidebar.classList.remove('-translate-x-full');
+                overlay.classList.remove('hidden');
+            } else {
+                sidebar.classList.add('-translate-x-full');
+                overlay.classList.add('hidden');
+            }
+        }
+
+        mobileBtn.addEventListener('click', toggleMenu);
+        overlay.addEventListener('click', toggleMenu);
+    </script>
+    <!-- Prism.js for syntax highlighting -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-csharp.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/line-numbers/prism-line-numbers.min.js"></script>
+</body>
+</html>

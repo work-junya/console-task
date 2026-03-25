@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C# 新人研修ポータル - TOP</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', 'Noto Sans JP', sans-serif; background-color: #0f172a; color: #f8fafc; overflow-x: hidden; }
+        .glass-panel { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .nav-item { transition: all 0.3s ease; }
+        .nav-item:hover { background: rgba(56, 189, 248, 0.1); border-left: 4px solid #38bdf8; color: #38bdf8; }
+        .nav-item.active { background: rgba(56, 189, 248, 0.2); border-left: 4px solid #0284c7; color: #0284c7; font-weight: bold; }
+        .task-card { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+        .task-card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px -5px rgba(56, 189, 248, 0.4); }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+    </style>
+</head>
+<body class="antialiased flex min-h-screen">
+
+    <!-- Mobile Header -->
+    <div class="md:hidden glass-panel flex justify-between items-center p-4 fixed top-0 left-0 right-0 z-50">
+        <h1 class="text-xl font-bold text-sky-400">C# Training</h1>
+        <button id="mobile-menu-btn" class="text-sky-400 focus:outline-none p-2">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Sidebar Navigation -->
+    <nav id="sidebar" class="glass-panel w-full md:w-72 flex-shrink-0 h-screen fixed md:sticky top-0 left-0 transform -translate-x-full md:translate-x-0 transition-transform duration-300 z-40 overflow-y-auto pt-16 md:pt-0">
+        <div class="p-6 hidden md:block">
+            <h1 class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-sky-400 to-blue-600">C# 新人研修</h1>
+            <p class="text-slate-400 text-sm mt-2">STEP 1 - メニュー</p>
+        </div>
+        <ul class="flex flex-col pb-20 md:pb-0 font-medium">
+            
+            <li>
+                <a href="index.html" class="nav-item flex items-center px-6 py-4 border-l-4 active">
+                    <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                    TOP (メニュー)
+                </a>
+            </li>
+            <li class="px-6 py-2 text-xs text-slate-500 uppercase tracking-wider mt-2">Tasks</li>
+
+            <li><a href="task01.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 01</a></li>
+            <li><a href="task02.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 02</a></li>
+            <li><a href="task03.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 03</a></li>
+            <li><a href="task04.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 04</a></li>
+            <li><a href="task05.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 05</a></li>
+            <li><a href="task06.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 06</a></li>
+            <li><a href="task07.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 07</a></li>
+            <li><a href="task08.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 08</a></li>
+            <li><a href="task09.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 09</a></li>
+            <li><a href="task10.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 10</a></li>
+            <li><a href="task11.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 11</a></li>
+            <li><a href="task12.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 12</a></li>
+            <li><a href="task13.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 13</a></li>
+            <li><a href="task14.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 14</a></li>
+            <li><a href="task15.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 15</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Range -->
+    <main class="flex-1 w-full max-w-full overflow-hidden pt-20 md:pt-0">
+        <div class="p-6 md:p-10 max-w-6xl mx-auto">
+            <header class="mb-10 text-center md:text-left">
+                <h2 class="text-4xl md:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-white to-slate-400 tracking-tight">C# Training Portal</h2>
+                <p class="text-slate-400 mt-4 text-lg">学習したい課題を選択してください。</p>
+            </header>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Task 01 Card -->
+                <a href="task01.html" class="task-card block glass-panel p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="text-6xl font-black">01</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-sky-300 mb-2 group-hover:text-sky-400 transition-colors">Task 01</h3>
+                    <p class="text-slate-300 text-sm">2つの数字を入力し、その合計を出力する基礎プログラムです。</p>
+                    <div class="mt-4 flex items-center text-sky-400 text-sm font-semibold group-hover:translate-x-2 transition-transform">
+                        コードを見る <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                    </div>
+                </a>
+        
+                <!-- Task 02 Card -->
+                <a href="task02.html" class="task-card block glass-panel p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="text-6xl font-black">02</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-sky-300 mb-2 group-hover:text-sky-400 transition-colors">Task 02</h3>
+                    <p class="text-slate-300 text-sm">入力された数字が奇数か偶数かを判定するプログラムです。</p>
+                    <div class="mt-4 flex items-center text-sky-400 text-sm font-semibold group-hover:translate-x-2 transition-transform">
+                        コードを見る <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                    </div>
+                </a>
+        
+                <!-- Task 03 Card -->
+                <a href="task03.html" class="task-card block glass-panel p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="text-6xl font-black">03</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-sky-300 mb-2 group-hover:text-sky-400 transition-colors">Task 03</h3>
+                    <p class="text-slate-300 text-sm">引数が1つの場合はそのまま出力、2つの場合は合計値を出力する条件分岐です。</p>
+                    <div class="mt-4 flex items-center text-sky-400 text-sm font-semibold group-hover:translate-x-2 transition-transform">
+                        コードを見る <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                    </div>
+                </a>
+        
+                <!-- Task 04 Card -->
+                <a href="task04.html" class="task-card block glass-panel p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="text-6xl font-black">04</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-sky-300 mb-2 group-hover:text-sky-400 transition-colors">Task 04</h3>
+                    <p class="text-slate-300 text-sm">割り算の切り捨て結果と、小数点ありの結果を2行で出力します。</p>
+                    <div class="mt-4 flex items-center text-sky-400 text-sm font-semibold group-hover:translate-x-2 transition-transform">
+                        コードを見る <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                    </div>
+                </a>
+        
+                <!-- Task 05 Card -->
+                <a href="task05.html" class="task-card block glass-panel p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="text-6xl font-black">05</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-sky-300 mb-2 group-hover:text-sky-400 transition-colors">Task 05</h3>
+                    <p class="text-slate-300 text-sm">数値以外が入力された場合にエラーで警告を出す例外処理(try-catch)の基礎です。</p>
+                    <div class="mt-4 flex items-center text-sky-400 text-sm font-semibold group-hover:translate-x-2 transition-transform">
+                        コードを見る <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                    </div>
+                </a>
+        
+                <!-- Task 06 Card -->
+                <a href="task06.html" class="task-card block glass-panel p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="text-6xl font-black">06</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-sky-300 mb-2 group-hover:text-sky-400 transition-colors">Task 06</h3>
+                    <p class="text-slate-300 text-sm">入力された任意の数の引数をすべて合計して出力する繰り返し処理(foreach)です。</p>
+                    <div class="mt-4 flex items-center text-sky-400 text-sm font-semibold group-hover:translate-x-2 transition-transform">
+                        コードを見る <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                    </div>
+                </a>
+        
+                <!-- Task 07 Card -->
+                <a href="task07.html" class="task-card block glass-panel p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="text-6xl font-black">07</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-sky-300 mb-2 group-hover:text-sky-400 transition-colors">Task 07</h3>
+                    <p class="text-slate-300 text-sm">入力された数字の数だけ、行ごとに★の記号が左に増えるプログラムです。</p>
+                    <div class="mt-4 flex items-center text-sky-400 text-sm font-semibold group-hover:translate-x-2 transition-transform">
+                        コードを見る <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                    </div>
+                </a>
+        
+                <!-- Task 08 Card -->
+                <a href="task08.html" class="task-card block glass-panel p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="text-6xl font-black">08</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-sky-300 mb-2 group-hover:text-sky-400 transition-colors">Task 08</h3>
+                    <p class="text-slate-300 text-sm">入力された数字の数だけ、行ごとに全角スペースで調整して★が右揃えで増えるプログラムです。</p>
+                    <div class="mt-4 flex items-center text-sky-400 text-sm font-semibold group-hover:translate-x-2 transition-transform">
+                        コードを見る <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                    </div>
+                </a>
+        
+                <!-- Task 09 Card -->
+                <a href="task09.html" class="task-card block glass-panel p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="text-6xl font-black">09</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-sky-300 mb-2 group-hover:text-sky-400 transition-colors">Task 09</h3>
+                    <p class="text-slate-300 text-sm">入力された数字の行数に合わせて、★でピラミッド(三角形)を描画するプログラムです。</p>
+                    <div class="mt-4 flex items-center text-sky-400 text-sm font-semibold group-hover:translate-x-2 transition-transform">
+                        コードを見る <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                    </div>
+                </a>
+        
+                <!-- Task 10 Card -->
+                <a href="task10.html" class="task-card block glass-panel p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="text-6xl font-black">10</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-sky-300 mb-2 group-hover:text-sky-400 transition-colors">Task 10</h3>
+                    <p class="text-slate-300 text-sm">複数の数字を入力し、Listを活用して昇順(小さい順)に並べ替えて出力します。</p>
+                    <div class="mt-4 flex items-center text-sky-400 text-sm font-semibold group-hover:translate-x-2 transition-transform">
+                        コードを見る <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                    </div>
+                </a>
+        
+                <!-- Task 11 Card -->
+                <a href="task11.html" class="task-card block glass-panel p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="text-6xl font-black">11</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-sky-300 mb-2 group-hover:text-sky-400 transition-colors">Task 11</h3>
+                    <p class="text-slate-300 text-sm">西暦を入力し、その年以降で一番近いうるう年を探索して出力します。</p>
+                    <div class="mt-4 flex items-center text-sky-400 text-sm font-semibold group-hover:translate-x-2 transition-transform">
+                        コードを見る <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                    </div>
+                </a>
+        
+                <!-- Task 12 Card -->
+                <a href="task12.html" class="task-card block glass-panel p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="text-6xl font-black">12</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-sky-300 mb-2 group-hover:text-sky-400 transition-colors">Task 12</h3>
+                    <p class="text-slate-300 text-sm">配列を使ってフィボナッチ数列を作成し、指定位置の値を取得します。</p>
+                    <div class="mt-4 flex items-center text-sky-400 text-sm font-semibold group-hover:translate-x-2 transition-transform">
+                        コードを見る <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                    </div>
+                </a>
+        
+                <!-- Task 13 Card -->
+                <a href="task13.html" class="task-card block glass-panel p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="text-6xl font-black">13</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-sky-300 mb-2 group-hover:text-sky-400 transition-colors">Task 13</h3>
+                    <p class="text-slate-300 text-sm">表示する★文字列のうち、指定された位置1ヶ所を特定の文字に置き換えます。</p>
+                    <div class="mt-4 flex items-center text-sky-400 text-sm font-semibold group-hover:translate-x-2 transition-transform">
+                        コードを見る <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                    </div>
+                </a>
+        
+                <!-- Task 14 Card -->
+                <a href="task14.html" class="task-card block glass-panel p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="text-6xl font-black">14</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-sky-300 mb-2 group-hover:text-sky-400 transition-colors">Task 14</h3>
+                    <p class="text-slate-300 text-sm">List<KeyValuePair>を使い、指定された複数箇所を特定の文字に置き換えます。</p>
+                    <div class="mt-4 flex items-center text-sky-400 text-sm font-semibold group-hover:translate-x-2 transition-transform">
+                        コードを見る <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                    </div>
+                </a>
+        
+                <!-- Task 15 Card -->
+                <a href="task15.html" class="task-card block glass-panel p-6 rounded-2xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                        <span class="text-6xl font-black">15</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-sky-300 mb-2 group-hover:text-sky-400 transition-colors">Task 15</h3>
+                    <p class="text-slate-300 text-sm">カンマ区切りで複数数字を入力し、各数字が何回登場したかをカウントして昇順に出力します。</p>
+                    <div class="mt-4 flex items-center text-sky-400 text-sm font-semibold group-hover:translate-x-2 transition-transform">
+                        コードを見る <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+                    </div>
+                </a>
+        
+            </div>
+        </div>
+    </main>
+
+    <!-- Overlay for mobile menu -->
+    <div id="mobile-overlay" class="fixed inset-0 bg-black bg-opacity-50 z-30 hidden md:hidden"></div>
+
+    <script>
+        const sidebar = document.getElementById('sidebar');
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const overlay = document.getElementById('mobile-overlay');
+
+        function toggleMenu() {
+            const isClosed = sidebar.classList.contains('-translate-x-full');
+            if (isClosed) {
+                sidebar.classList.remove('-translate-x-full');
+                overlay.classList.remove('hidden');
+            } else {
+                sidebar.classList.add('-translate-x-full');
+                overlay.classList.add('hidden');
+            }
+        }
+
+        mobileBtn.addEventListener('click', toggleMenu);
+        overlay.addEventListener('click', toggleMenu);
+    </script>
+</body>
+</html>
