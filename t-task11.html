@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 11 - Tsunematsu版</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/line-numbers/prism-line-numbers.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', 'Noto Sans JP', sans-serif; background-color: #064e3b; color: #f8fafc; overflow-x: hidden; }
+        .glass-panel { background: rgba(2, 44, 34, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .nav-item { transition: all 0.3s ease; }
+        .nav-item:hover { background: rgba(52, 211, 153, 0.1); border-left: 4px solid #34d399; color: #34d399; }
+        .nav-item.active { background: rgba(52, 211, 153, 0.2); border-left: 4px solid #10b981; color: #10b981; font-weight: bold; }
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: #064e3b; }
+        ::-webkit-scrollbar-thumb { background: #047857; border-radius: 4px; }
+        /* Code Box Theme for Tsune version */
+        .tsune-code { border-color: #059669 !important; }
+        .tsune-top-bar { background-color: rgba(6, 78, 59, 0.9) !important; border-bottom-color: #047857 !important; }
+    </style>
+</head>
+<body class="line-numbers text-emerald-50 antialiased flex flex-col md:flex-row min-h-screen relative">
+
+    <div class="md:hidden glass-panel flex justify-between items-center p-4 fixed top-0 left-0 right-0 z-50">
+        <h1 class="text-xl font-bold text-emerald-400">Task 11</h1>
+        <button id="mobile-menu-btn" class="text-emerald-400 focus:outline-none p-2">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+        </button>
+    </div>
+
+    <nav id="sidebar" class="glass-panel w-full md:w-72 flex-shrink-0 h-screen fixed md:sticky top-0 left-0 transform -translate-x-full md:translate-x-0 transition-transform duration-300 z-40 overflow-y-auto pt-16 md:pt-0">
+        <div class="p-6 hidden md:block">
+            <h1 class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-emerald-400 to-teal-600">C# 新人研修</h1>
+            <p class="text-emerald-200/50 text-sm mt-2">STEP 1 - Tsunematsu版一覧</p>
+        </div>
+        <ul class="flex flex-col pb-20 md:pb-0 font-medium">
+            
+            <li>
+                <a href="index.html" class="nav-item flex items-center px-6 py-4 border-l-4 border-transparent text-slate-300">
+                    <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                    TOP (模範解答)
+                </a>
+            </li>
+            <li class="px-6 py-2 text-xs text-slate-500 uppercase tracking-wider mt-2">その他</li>
+            <li>
+                <a href="t-index.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-emerald-400 font-bold hover:text-emerald-300">
+                    <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    Tsunematsu版 (恒松さんVer)
+                </a>
+            </li>
+            <li class="px-6 py-2 text-xs text-slate-500 uppercase tracking-wider mt-2">Tasks (Tsunematsu版)</li>
+
+            <li><a href="t-task01.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 01</a></li>
+            <li><a href="t-task02.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 02</a></li>
+            <li><a href="t-task03.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 03</a></li>
+            <li><a href="t-task04.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 04</a></li>
+            <li><a href="t-task05.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 05</a></li>
+            <li><a href="t-task06.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 06</a></li>
+            <li><a href="t-task07.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 07</a></li>
+            <li><a href="t-task08.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 08</a></li>
+            <li><a href="t-task09.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 09</a></li>
+            <li><a href="t-task10.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 10</a></li>
+            <li><a href="t-task11.html" class="nav-item flex items-center px-6 py-3 border-l-4 active border-emerald-400 text-emerald-400">Task 11</a></li>
+            <li><a href="t-task12.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 12</a></li>
+            <li><a href="t-task13.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 13</a></li>
+            <li><a href="t-task14.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 14</a></li>
+            <li><a href="t-task15.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 15</a></li>
+        </ul>
+    </nav>
+
+    <main class="flex-1 w-full max-w-full overflow-hidden pt-20 md:pt-0 pb-10">
+        <div class="p-4 md:p-8 max-w-6xl mx-auto">
+            <header class="mb-6 flex flex-col md:flex-row md:justify-between md:items-end">
+                <div>
+                    <h2 class="text-3xl font-bold text-white tracking-tight">Task 11 <span class="text-sm font-normal text-emerald-400 ml-2">Tsunematsu版</span></h2>
+                    <p class="text-emerald-200/70 mt-2">Tsunematsu版: 直近のうるう年を探索して出力</p>
+                </div>
+                <div class="flex items-center space-x-4 mt-4 md:mt-0">
+                    <a href="task11.html" class="flex items-center px-4 py-2 bg-sky-600/20 text-sky-400 hover:bg-sky-600/40 rounded-lg transition-colors text-sm font-semibold border border-sky-500/30">
+                        比較する: 模範解答を見る
+                    </a>
+                    <a href="t-index.html" class="md:flex hidden items-center px-4 py-2 border border-emerald-500 text-emerald-400 hover:bg-emerald-500 hover:text-white rounded-lg transition-colors text-sm font-semibold">
+                        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                        TOPに戻る
+                    </a>
+                </div>
+            </header>
+            
+            <div class="glass-panel rounded-xl shadow-2xl overflow-hidden relative border tsune-code">
+                <div class="tsune-top-bar px-4 py-2 border-b flex items-center justify-between">
+                    <div class="flex items-center">
+                        <div class="flex space-x-2 mr-4">
+                            <div class="w-3 h-3 rounded-full bg-red-500"></div><div class="w-3 h-3 rounded-full bg-yellow-500"></div><div class="w-3 h-3 rounded-full bg-green-500"></div>
+                        </div>
+                        <span class="text-xs text-emerald-300 font-mono">Tsunematsu/TASK11.cs</span>
+                    </div>
+                </div>
+                <div class="w-full overflow-x-auto">
+                    <pre class="m-0 border-0 rounded-none bg-transparent !p-4 md:!p-6 text-sm md:text-base"><code class="language-csharp">﻿using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TASK_11
+{
+    /*
+    引数で任意の数値を1つ以上受け取り、それを昇順でソートした結果を出力してください。
+    ソートはArrayListクラスで行うものとします。
+    ※引数が1つもない場合はエラーメッセージ
+    ※引数が数値以外の場合はエラーメッセージ
+
+   〈例〉
+　  引数：3, 10, 7
+　  結果：3, 7, 10
+   */
+
+    class TASK11
+    {
+        static void Main(string[] args)
+        {
+            ArrayList arr = new ArrayList();        　　　　 //arr というArrayList型の配列を作る
+
+            string a = Console.ReadLine();　　　　　　　　　 //a に文字列を入れる（数値でも文字でも可）
+
+            arr.Add(a);　　　　　　　　　　　　　　　　　　　//arr[0]に a を代入
+
+            if ((string)arr[0] == string.Empty)　　　　　　　//もしarr[0]が空文字だったら、エラー
+            {
+              Console.WriteLine(&quot;エラー：引数を入力してください。&quot;);
+            }
+            else
+            {
+                for(int i = 0 ;i &lt; arr.Count;i++)    　　　　 //もしarr[0]が空文字ではなかったら、
+                {  　　　　　　　　　　　　　　　　　　　　　
+                    if ((string)arr[i] != string.Empty)　　　 //a0に文字を代入し、そのaが空文字ならifから抜け、forから抜ける　　 //aが空文字でなかったら、arrに追加していく。
+                    {
+                        a = Console.ReadLine();
+                        if(a == string.Empty)
+                        {
+                            break;
+                        }
+                        else
+                        {
+                            arr.Add(a);
+                        }          
+                    }
+                    else
+                    {
+                        break;
+                    }
+                }
+            }
+
+            Console.Write(&quot;引数：&quot;);
+            int count_1 = 0;
+
+            for (int i = 0;i &lt; arr.Count; i++)　　　　　　　//引数を表示する
+            {
+                if (count_1 == arr.Count - 1)
+                {
+                    Console.WriteLine(arr[i]);
+                }
+                else
+                {
+                    Console.Write($&quot;{arr[i]},&quot;);
+                }
+
+                count_1++;
+            }
+         
+            int[] numbers = new int[arr.Count];　　　　　　　　　　 　//int型のnumbersを配列数（arr.Count）個で作る
+
+            try
+            {
+                for (int i = 0; i &lt; arr.Count; i++)                   //ArrayList は型が不定であるため,一個すつ string型にそろえる
+                {　　　　　　　　　　　　　　　　
+                    string b = &quot;&quot;;
+                    b = arr[i].ToString();　　　　　　　　　　　
+                    numbers[i] = int.Parse(b);　　　　　　　　　　　  //string型に揃ったら、int型に変換していく　※また、数値以外が入力された場合、ここでエラーが発生し、catchに飛ぶ。
+                }
+
+                Array.Sort(numbers);  　　　　　　　　　　　　　　　　//ここで昇順に並べ替えてる
+
+                int count_2 = 0;
+                Console.Write(&quot;結果：&quot;);
+
+                for (int i = 0; i &lt; numbers.Length; i++)　　　　　　　//昇順にしたnumbersを表示する
+                {
+                    if (count_2 == numbers.Length - 1)
+                    {
+                        Console.WriteLine(numbers[i]);
+                    }
+                    else
+                    {
+                        Console.Write($&quot;{numbers[i]},&quot;);
+                    }
+
+                    count_2++;
+                }
+            }
+            catch (Exception e)
+            {
+                Console.WriteLine(&quot;エラー：引数に数字以外のものが含まれています。&quot;);
+            }
+           
+
+            Console.ReadKey();
+
+        }
+    }
+}
+</code></pre>
+                </div>
+            </div>
+            
+            <div class="mt-8 text-center md:hidden pb-10">
+                <a href="t-index.html" class="inline-flex items-center px-6 py-3 bg-emerald-900 border border-emerald-700 text-emerald-300 hover:text-white rounded-xl transition-colors font-semibold">
+                    <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    TOPメニューに戻る
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <div id="mobile-overlay" class="fixed inset-0 bg-black bg-opacity-50 z-30 hidden md:hidden"></div>
+    <script>
+        const sidebar = document.getElementById('sidebar');
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const overlay = document.getElementById('mobile-overlay');
+
+        function toggleMenu() {
+            if(sidebar.classList.contains('-translate-x-full')) { sidebar.classList.remove('-translate-x-full'); overlay.classList.remove('hidden'); }
+            else { sidebar.classList.add('-translate-x-full'); overlay.classList.add('hidden'); }
+        }
+        mobileBtn.addEventListener('click', toggleMenu); overlay.addEventListener('click', toggleMenu);
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-csharp.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/line-numbers/prism-line-numbers.min.js"></script>
+</body>
+</html>

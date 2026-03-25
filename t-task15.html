@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 15 - Tsunematsu版</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/line-numbers/prism-line-numbers.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', 'Noto Sans JP', sans-serif; background-color: #064e3b; color: #f8fafc; overflow-x: hidden; }
+        .glass-panel { background: rgba(2, 44, 34, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .nav-item { transition: all 0.3s ease; }
+        .nav-item:hover { background: rgba(52, 211, 153, 0.1); border-left: 4px solid #34d399; color: #34d399; }
+        .nav-item.active { background: rgba(52, 211, 153, 0.2); border-left: 4px solid #10b981; color: #10b981; font-weight: bold; }
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: #064e3b; }
+        ::-webkit-scrollbar-thumb { background: #047857; border-radius: 4px; }
+        /* Code Box Theme for Tsune version */
+        .tsune-code { border-color: #059669 !important; }
+        .tsune-top-bar { background-color: rgba(6, 78, 59, 0.9) !important; border-bottom-color: #047857 !important; }
+    </style>
+</head>
+<body class="line-numbers text-emerald-50 antialiased flex flex-col md:flex-row min-h-screen relative">
+
+    <div class="md:hidden glass-panel flex justify-between items-center p-4 fixed top-0 left-0 right-0 z-50">
+        <h1 class="text-xl font-bold text-emerald-400">Task 15</h1>
+        <button id="mobile-menu-btn" class="text-emerald-400 focus:outline-none p-2">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+        </button>
+    </div>
+
+    <nav id="sidebar" class="glass-panel w-full md:w-72 flex-shrink-0 h-screen fixed md:sticky top-0 left-0 transform -translate-x-full md:translate-x-0 transition-transform duration-300 z-40 overflow-y-auto pt-16 md:pt-0">
+        <div class="p-6 hidden md:block">
+            <h1 class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-emerald-400 to-teal-600">C# 新人研修</h1>
+            <p class="text-emerald-200/50 text-sm mt-2">STEP 1 - Tsunematsu版一覧</p>
+        </div>
+        <ul class="flex flex-col pb-20 md:pb-0 font-medium">
+            
+            <li>
+                <a href="index.html" class="nav-item flex items-center px-6 py-4 border-l-4 border-transparent text-slate-300">
+                    <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                    TOP (模範解答)
+                </a>
+            </li>
+            <li class="px-6 py-2 text-xs text-slate-500 uppercase tracking-wider mt-2">その他</li>
+            <li>
+                <a href="t-index.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-emerald-400 font-bold hover:text-emerald-300">
+                    <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    Tsunematsu版 (恒松さんVer)
+                </a>
+            </li>
+            <li class="px-6 py-2 text-xs text-slate-500 uppercase tracking-wider mt-2">Tasks (Tsunematsu版)</li>
+
+            <li><a href="t-task01.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 01</a></li>
+            <li><a href="t-task02.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 02</a></li>
+            <li><a href="t-task03.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 03</a></li>
+            <li><a href="t-task04.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 04</a></li>
+            <li><a href="t-task05.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 05</a></li>
+            <li><a href="t-task06.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 06</a></li>
+            <li><a href="t-task07.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 07</a></li>
+            <li><a href="t-task08.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 08</a></li>
+            <li><a href="t-task09.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 09</a></li>
+            <li><a href="t-task10.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 10</a></li>
+            <li><a href="t-task11.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 11</a></li>
+            <li><a href="t-task12.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 12</a></li>
+            <li><a href="t-task13.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 13</a></li>
+            <li><a href="t-task14.html" class="nav-item flex items-center px-6 py-3 border-l-4 border-transparent text-slate-300">Task 14</a></li>
+            <li><a href="t-task15.html" class="nav-item flex items-center px-6 py-3 border-l-4 active border-emerald-400 text-emerald-400">Task 15</a></li>
+        </ul>
+    </nav>
+
+    <main class="flex-1 w-full max-w-full overflow-hidden pt-20 md:pt-0 pb-10">
+        <div class="p-4 md:p-8 max-w-6xl mx-auto">
+            <header class="mb-6 flex flex-col md:flex-row md:justify-between md:items-end">
+                <div>
+                    <h2 class="text-3xl font-bold text-white tracking-tight">Task 15 <span class="text-sm font-normal text-emerald-400 ml-2">Tsunematsu版</span></h2>
+                    <p class="text-emerald-200/70 mt-2">Tsunematsu版: 出現回数をカウントして昇順出力</p>
+                </div>
+                <div class="flex items-center space-x-4 mt-4 md:mt-0">
+                    <a href="task15.html" class="flex items-center px-4 py-2 bg-sky-600/20 text-sky-400 hover:bg-sky-600/40 rounded-lg transition-colors text-sm font-semibold border border-sky-500/30">
+                        比較する: 模範解答を見る
+                    </a>
+                    <a href="t-index.html" class="md:flex hidden items-center px-4 py-2 border border-emerald-500 text-emerald-400 hover:bg-emerald-500 hover:text-white rounded-lg transition-colors text-sm font-semibold">
+                        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                        TOPに戻る
+                    </a>
+                </div>
+            </header>
+            
+            <div class="glass-panel rounded-xl shadow-2xl overflow-hidden relative border tsune-code">
+                <div class="tsune-top-bar px-4 py-2 border-b flex items-center justify-between">
+                    <div class="flex items-center">
+                        <div class="flex space-x-2 mr-4">
+                            <div class="w-3 h-3 rounded-full bg-red-500"></div><div class="w-3 h-3 rounded-full bg-yellow-500"></div><div class="w-3 h-3 rounded-full bg-green-500"></div>
+                        </div>
+                        <span class="text-xs text-emerald-300 font-mono">Tsunematsu/TASK15.cs</span>
+                    </div>
+                </div>
+                <div class="w-full overflow-x-auto">
+                    <pre class="m-0 border-0 rounded-none bg-transparent !p-4 md:!p-6 text-sm md:text-base"><code class="language-csharp">﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Text.RegularExpressions;
+using System.Threading.Tasks;
+using static System.Net.Mime.MediaTypeNames;
+
+namespace TASK_15
+{
+    /*
+    引数を2つ受け取り、指定位置に任意の文字を、それ以外は★を表示する1行の文字列を出力してください。
+    引数1 : 文字列全体の長さ
+    引数2 : 指定位置と出力文字の組み合わせ(数字とハイフンを連結したもの)
+
+    ※引数が3つ以上 or 1つ以下の場合はエラーメッセージ
+    ※引数1もしくは引数2の前半が数値以外の場合はエラーメッセージ
+    ※引数1もしくは引数2の前半が負数の場合はエラーメッセージ
+
+   〈例〉
+
+　  引数：10, 5-●
+　  結果：★★★★●★★★★★
+     */
+    class TASK15
+    {
+        static void Main(string[] args)
+        {
+            //第1引数入力
+            string firstArg = Console.ReadLine();
+            //第1引数の数値判定（エラーチェック）
+            CheckFirstArg(firstArg);
+
+            //第2引数入力
+            string secondArg = Console.ReadLine();
+            //第2引数の&quot;-&quot;までのIndexを取得 ex) 123-aaa → index == 3
+            int index = secondArg.IndexOf(&quot;-&quot;);
+
+            try
+            {
+                GetSecondArgNumber(secondArg, index);
+            }
+            catch (Exception e)
+            {
+                Console.WriteLine(&quot;エラー：第2引数は (数値)-(文字列) の形で入力してください。&quot;);
+                Exit();
+            }
+
+            //第2引数の数値部分の数値判定（エラーチェック）
+            CheckSecondArg(GetSecondArgNumber(secondArg, index), index);
+
+            //int型に直した　intFirstArg　の宣言
+            int intFirstArg = int.Parse(firstArg);
+            //必要な★を準備する
+            string star = new string(&#x27;★&#x27;, intFirstArg - 1);
+
+            //引数の表示
+            PrintHikisu(firstArg, secondArg);
+
+            //最終結果の表示
+            if(int.Parse(firstArg) &gt;= int.Parse(GetSecondArgNumber(secondArg, index)))
+            {
+                Console.WriteLine($&quot;結果：{Process(star, GetSecondArgNumber(secondArg, index), GetSecondArgCharacter(secondArg, index))}&quot;);
+            }
+            else
+            {
+                Console.WriteLine(&quot;エラー：第1引数 &gt;= 第2引数を満たしません。&quot;);
+            }
+
+            Console.ReadKey();
+        }
+
+        #region 第1引数の数値判定
+        /// &lt;summary&gt;
+        /// 第1引数の数値判定
+        /// &lt;/summary&gt;
+        /// &lt;param name=&quot;first_arg&quot;&gt;第1引数&lt;/param&gt;
+        static void CheckFirstArg(string first_arg)
+        {
+            //第1引数の整数チェック用変数
+            int tryParseFirstArg;
+
+            //第1引数の整数チェック
+            if (int.TryParse(first_arg, out tryParseFirstArg))
+            {
+                //第1引数の正負を調べる
+                if (tryParseFirstArg &gt; 0)
+                {//正のとき
+                 //→通過する
+                }
+                else if (tryParseFirstArg == 0)
+                {
+                    Console.WriteLine(&quot;エラー：第1引数に０より大きい数値を入力してください。&quot;);
+                    Exit();
+                }
+                else
+                {//負のとき 
+                    Console.WriteLine(&quot;エラー：第1引数が負の値になっています。&quot;);
+                    Exit();
+                }
+            }
+            else
+            {//文字列のとき
+                //空文字のとき
+                if (first_arg == &quot;&quot;)
+                {
+                    Console.WriteLine(&quot;エラー：第1引数が空文字になっています。&quot;);
+                    Exit();
+                }
+                //空文字でないとき
+                else
+                {
+                    Console.WriteLine(&quot;エラー：第1引数に数値以外が含まれています。&quot;);
+                    Exit();
+                }
+            }
+        }
+        #endregion
+
+        #region 第2引数の数値部分を取り出す
+        /// &lt;summary&gt;
+        /// 第2引数の数値部分を取り出す
+        /// &lt;/summary&gt;
+        /// &lt;param name=&quot;second_arg&quot;&gt;第2引数&lt;/param&gt;
+        /// &lt;param name=&quot;index&quot;&gt;第2引数の&quot;-&quot;までのIndex番号&lt;/param&gt;
+        /// &lt;returns&gt;&lt;/returns&gt;
+        //第2引数の数値部分を取り出す
+        static string GetSecondArgNumber(string second_arg, int index)
+        {
+            //第2引数の数値部分　宣言
+            string second_arg_number;
+            //第2引数の数値部分を取り出す
+            second_arg_number = second_arg.Substring(0, index);
+
+            return second_arg_number;
+
+        }
+        #endregion
+
+        #region 第2引数の文字部分を取り出す
+        /// &lt;summary&gt;
+        /// 第2引数の文字部分を取り出す
+        /// &lt;/summary&gt;
+        /// &lt;param name=&quot;second_arg&quot;&gt;第2引数&lt;/param&gt;
+        /// &lt;param name=&quot;index&quot;&gt;第2引数の&quot;-&quot;までのIndex番号&lt;/param&gt;
+        /// &lt;returns&gt;&lt;/returns&gt;
+        //第2引数の文字部分を取り出す
+        static string GetSecondArgCharacter(string second_arg, int index)
+        {
+            //第2引数の文字部分　宣言
+            string second_arg_character;
+
+            //第2引数の文字部分を取り出す
+            second_arg_character = second_arg.Substring(index + 1);
+
+            return second_arg_character;
+        }
+        #endregion
+
+        #region　第2引数の数値部分が整数であるかチェックする
+        /// &lt;summary&gt;
+        /// 第2引数の数値部分が整数であるかチェックする
+        /// &lt;/summary&gt;
+        /// &lt;param name=&quot;second_arg_number&quot;&gt;第2引数の数値部分&lt;/param&gt;
+        /// &lt;param name=&quot;index&quot;&gt;第2引数の&quot;-&quot;までのIndex番号&lt;/param&gt;
+        static void CheckSecondArg(string second_arg_number, int index)
+        {
+            //第2引数の整数チェック用変数
+            int tryParseSecondArg;
+
+            //第2引数の整数チェック
+            //第2引数の先頭に&quot;-&quot;があるとき
+            if (index == 0)
+            {
+                Console.WriteLine(&quot;エラー：第2引数前半が負の値になっています。または、数値以外が含まれています。&quot;);
+                Exit();
+            }
+            //第2引数の先頭に&quot;-&quot;がないとき
+            else
+            {
+                //第2引数が整数であるかを調べる
+                //整数のとき
+                if (int.TryParse(second_arg_number, out tryParseSecondArg))
+                {
+                    if (second_arg_number == &quot;0&quot;)
+                    {
+                        Console.WriteLine(&quot;エラー：第2引数前半には、０より大きい数値を入力してください。&quot;);
+                        Exit();
+                    }
+                }
+                //文字列のとき
+                else
+                {
+                    Console.WriteLine(&quot;エラー：第2引数前半に数値以外が含まれています。&quot;);
+                    Exit();
+                }
+            }
+        }
+        #endregion
+
+        #region　最終結果を表示するメソッド
+        /// &lt;summary&gt;
+        /// 最終結果を表示する
+        /// &lt;/summary&gt;
+        /// &lt;param name=&quot;star&quot;&gt;(第1引数 - 1)個分の★&lt;/param&gt;
+        /// &lt;param name=&quot;second_arg_number&quot;&gt;第2引数の数値部分&lt;/param&gt;
+        /// &lt;param name=&quot;second_arg_character&quot;&gt;第2引数の文字部分&lt;/param&gt;
+        /// &lt;returns&gt;&lt;/returns&gt;
+        static string Process(string star, string second_arg_number, string second_arg_character)
+        {
+            //resultに★と文字列を代入
+            string result = star.Insert(int.Parse(second_arg_number) - 1, second_arg_character);
+            //resultを返す
+            return result;
+        }
+        #endregion
+
+        #region 引数の表示
+        /// &lt;summary&gt;
+        /// 引数の表示
+        /// &lt;/summary&gt;
+        /// &lt;param name=&quot;first_arg&quot;&gt;第1引数&lt;/param&gt;
+        /// &lt;param name=&quot;second_arg&quot;&gt;第2引数&lt;/param&gt;
+        static void PrintHikisu(string first_arg, string second_arg)
+        {
+            Console.WriteLine($&quot;引数：{first_arg},{second_arg}&quot;);
+        }
+        #endregion
+
+        #region エラー時の強制終了
+        /// &lt;summary&gt;
+        /// エラー時の強制終了
+        /// &lt;/summary&gt;
+        static void Exit()
+        {
+            Console.ReadKey();
+            Environment.Exit(0);
+        }
+        #endregion
+
+        
+    }
+}
+
+
+
+//class TASK15
+//{
+//    static void Main(string[] args)
+//    {
+
+//        string a = Console.ReadLine();          //引数１：数字
+
+
+
+//        string b = Console.ReadLine();                //引数２：数字-〇●△
+
+//        int a_tryParse;
+//        int b_mae_tryParse;
+//        string b_mae;
+//        string b_ato;
+//        string b_minus;
+//        int b_minusInt;
+
+//        int num = b.IndexOf(&quot;-&quot;);
+
+
+
+
+//        //bool[判定結果] = int.TryParse([変換できるかどうか判定したいstring型変数], out [変換できたときに代入するint型変数]);
+//        if (int.TryParse(a, out a_tryParse) &amp;&amp; int.Parse(a) &gt;= 0)
+//        {
+//            if (num == 0)
+//            {
+//                b_minus = b.Remove(0, 1);
+//                int b_num = b_minus.IndexOf(&quot;-&quot;);
+//                b_minus = b_minus.Substring(0, b_num);
+
+//                if (int.TryParse(b_minus, out b_minusInt))
+//                {
+//                    Console.WriteLine(&quot;エラー：引数２に正の数値を入力してください。&quot;);
+//                }
+//                else
+//                {
+//                    Console.WriteLine(&quot;エラー：引数２に数値以外が含まれています。&quot;);
+//                }
+
+//            }
+//            else
+//            {
+//                //b_mae &gt;0だろう。。。
+//                b_mae = b.Substring(0, num);
+//                b_ato = b.Substring(num + 1, b.Length - num - 1);
+
+
+//                if (int.TryParse(b_mae, out b_mae_tryParse))
+//                {
+//                    if (int.Parse(a) &gt;= int.Parse(b_mae))
+//                    {
+//                        Hikisu(a, b);
+//                        Star(a, int.Parse(b_mae), b_ato);
+//                    }
+//                    else
+//                    {
+//                        Console.WriteLine(&quot;エラー：引数１ &gt;=  引数２を満たしません。&quot;);
+//                    }
+//                }
+//                else
+//                {
+//                    Console.WriteLine(&quot;エラー：引数２に数値以外が含まれています。&quot;);
+//                }
+
+//            }
+
+//        }
+//        else if (int.TryParse(a, out a_tryParse) &amp;&amp; int.Parse(a) &lt;= 0) // a は数字じゃない　か　a &lt; 0
+//        {
+//            // Console.WriteLine(&quot;エラー：引数１が負の値です。&quot;);
+//            if (num == 0)
+//            {
+//                b_minus = b.Remove(0, 1);
+//                int b_num = b_minus.IndexOf(&quot;-&quot;);
+//                b_minus = b_minus.Substring(0, b_num);
+
+//                if (int.TryParse(b_minus, out b_minusInt))
+//                {
+//                    Console.WriteLine(&quot;エラー：引数１、引数２に正の数値を入力してください。&quot;);
+//                }
+//                else
+//                {
+//                    Console.WriteLine(&quot;エラー：引数１に正の数値を入力してください。また、引数２に数値以外が含まれています。&quot;);
+//                }
+
+//            }
+//            else
+//            {
+//                //a は負だけどbはどうだ・・？
+//                b_mae = b.Substring(0, num);
+//                b_ato = b.Substring(num + 1, b.Length - num - 1);
+
+//                if (int.TryParse(b_mae, out b_mae_tryParse))
+//                {
+//                    Console.WriteLine(&quot;エラー：引数１に正の数値を入力してください。&quot;);
+//                }
+//                else
+//                {
+//                    Console.WriteLine(&quot;エラー：引数１に正の数値を入力してください。また、引数２に数値以外が含まれています。&quot;);
+//                }
+//            }
+
+//        }
+//        else //aは文字列だ
+//        {
+//            if (num == 0)
+//            {
+//                b_minus = b.Remove(0, 1);
+//                int b_num = b_minus.IndexOf(&quot;-&quot;);
+//                b_minus = b_minus.Substring(0, b_num);
+
+//                if (int.TryParse(b_minus, out b_minusInt))
+//                {
+//                    Console.WriteLine(&quot;エラー：引数１に数値以外が含まれます。また、引数２に正の数値を入力してください。&quot;);
+//                }
+//                else
+//                {
+//                    Console.WriteLine(&quot;エラー：引数１、数値２に数値以外が含まれます。&quot;);
+//                }
+
+//            }
+//            else
+//            {
+//                //a は文字だけどｂはどうだ・・？
+//                b_mae = b.Substring(0, num);
+//                b_ato = b.Substring(num + 1, b.Length - num - 1);
+
+//                if (int.TryParse(b_mae, out b_mae_tryParse))
+//                {
+//                    Console.WriteLine(&quot;エラー：引数１に数値以外が含まれています。&quot;);
+//                }
+//                else
+//                {
+//                    Console.WriteLine(&quot;エラー：引数１、数値２に数値以外が含まれます。&quot;);
+//                }
+//            }
+
+//        }
+
+
+//        Console.ReadKey();
+//    }
+
+
+//    static void Star(string x, int y, string z)
+//    {
+//        string star = &quot;&quot;;
+//        string result;
+
+//        for (int i = 0; i &lt; int.Parse(x) - 1; i++)   //必要な★を準備する
+//        {
+//            star += &quot;★&quot;;
+//        }
+//        result = star.Insert(y - 1, z);
+
+//        Console.WriteLine($&quot;結果：{result}&quot;);
+//    }
+
+
+//    static void Hikisu(string a, string b)
+//    {
+//        Console.WriteLine($&quot;引数：{a},{b}&quot;);
+
+//    }
+//}</code></pre>
+                </div>
+            </div>
+            
+            <div class="mt-8 text-center md:hidden pb-10">
+                <a href="t-index.html" class="inline-flex items-center px-6 py-3 bg-emerald-900 border border-emerald-700 text-emerald-300 hover:text-white rounded-xl transition-colors font-semibold">
+                    <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    TOPメニューに戻る
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <div id="mobile-overlay" class="fixed inset-0 bg-black bg-opacity-50 z-30 hidden md:hidden"></div>
+    <script>
+        const sidebar = document.getElementById('sidebar');
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const overlay = document.getElementById('mobile-overlay');
+
+        function toggleMenu() {
+            if(sidebar.classList.contains('-translate-x-full')) { sidebar.classList.remove('-translate-x-full'); overlay.classList.remove('hidden'); }
+            else { sidebar.classList.add('-translate-x-full'); overlay.classList.add('hidden'); }
+        }
+        mobileBtn.addEventListener('click', toggleMenu); overlay.addEventListener('click', toggleMenu);
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-csharp.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/line-numbers/prism-line-numbers.min.js"></script>
+</body>
+</html>
